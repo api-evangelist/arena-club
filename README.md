@@ -72,21 +72,57 @@ Arena Club is a technology-first trading-card and collectibles platform founded 
 
 Everything profiled for Arena Club is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arena-club/](https://apis.io/providers/arena-club/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Arena Club API](https://apis.io/apis/arena-club/arena-club-api/) — Arena Club API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV2ChatRolesResponse](https://apis.io/schemas/arena-club/arena-club-get-api-v2-chat-roles-response/)
+- [GetV2TagsResponse](https://apis.io/schemas/arena-club/arena-club-get-v2-tags-response/)
+- [PostApiV2ChatChatsRequest](https://apis.io/schemas/arena-club/arena-club-post-api-v2-chat-chats-request/)
+- [PostApiV2ChatChatsResponse](https://apis.io/schemas/arena-club/arena-club-post-api-v2-chat-chats-response/)
+- [PostApiV2ChatRolesResponse](https://apis.io/schemas/arena-club/arena-club-post-api-v2-chat-roles-response/)
+- [PutApiV2ChatGoalsGoalidResponse](https://apis.io/schemas/arena-club/arena-club-put-api-v2-chat-goals-goalid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Arena Club Context](https://apis.io/jsonld/arena-club/arena-club-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Arena Club API Rules](https://apis.io/rules/arena-club/arena-club-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Arena Club Authentication](https://apis.io/security/arena-club/arena-club-authentication/)
 - [Arena Club Domain Security](https://apis.io/security/arena-club/arena-club-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Arena Club Rate Limits](https://apis.io/rate-limits/arena-club/arena-club-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://arenaclub.com)
+- [Documentation](https://developer.zendesk.com/)
+- [Getting started](https://developer.zendesk.com/documentation/conversations/getting-started/key-concepts)
 - [Sign up](https://arenaclub.com/signup)
 - [Support](https://arenaclubsupport.zendesk.com/hc/en-us)
 - [Terms of service](https://info.arenaclub.com/tos)
@@ -95,7 +131,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.6** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -129,6 +165,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 12.5** — Payments
 
