@@ -80,6 +80,12 @@ Everything profiled for Arena Club is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Arena Club Webhooks](https://apis.io/asyncapis/arena-club/arena-club-webhooks/)
+
 #### JSON Schema (6)
 
 The data models the API reads and writes.
@@ -131,18 +137,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.6** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 13.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 4.8 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -167,8 +173,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.5** — Payments
+**Regulatory alignment 7.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arena-club/](https://apis.io/providers/arena-club/).
 
